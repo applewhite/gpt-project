@@ -1,0 +1,12 @@
+# Default configuration
+database:
+  # Use SQLite by default. For Postgres: export DATABASE_URL env var instead.
+  url: "sqlite:///data/price.db"
+
+ingestion:
+  us:
+    tickers_csv: "data/us_tickers.csv"   # edit this file to control tickers
+    interval: "1d"
+  kr:
+    markets: ["KOSPI", "KOSDAQ"]
+    interval: "d"   # daily
